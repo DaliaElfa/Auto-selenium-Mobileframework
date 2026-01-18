@@ -1,0 +1,25 @@
+package utils;
+
+import java.io.FileInputStream;
+import java.io.IOException;
+import java.util.Properties;
+
+public class BrowserStackConfig {
+
+    private static Properties properties = new Properties();
+
+    static {
+        try {
+            FileInputStream fis =
+                    new FileInputStream("src/main/resources/browserstack.properties");
+            properties.load(fis);
+        } catch (IOException e) {
+            throw new RuntimeException("❌ Failed to load browserstack.properties", e);
+        }
+    }
+
+    public static String get(String key) {
+        return properties.getProperty(key);
+    }
+}
+

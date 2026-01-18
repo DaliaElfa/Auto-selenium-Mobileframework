@@ -1,0 +1,38 @@
+{
+  "LoginPage": [
+    {
+      "CICField": [
+        {
+          "IOSArabic": "PreLogin-Login-useTouchId-login",
+          "IOSEnglish": "PreLogin-Login-useTouchId-login",
+          "AndroidArabic": ".widget.Button[2]",
+          "AndroidEnglish": ""
+        }
+      ],
+      "UserField": [
+        {
+          "IOSArabic": "PreLogin-Login-useTouchId-login",
+          "IOSEnglish": "PreLogin-Login-useTouchId-login",
+          "AndroidArabic": "PreLogin-Login-useTouchId-login",
+          "AndroidEnglish": "PreLogin-Login-useTouchId-login"
+        }
+      ],
+      "PasswordField": [
+        {
+          "IOSArabic": "(.//*[@label='تسجيل الدخول'])[1]",
+          "IOSEnglish": "//*[@label='Login' or @label='Login, disabled']",
+          "AndroidArabic": "//*[@text='Login']",
+          "AndroidEnglish": "//*[@text='Login']"
+        }
+      ],
+      "btn_login": [
+        {
+          "IOSArabic": "(.//*[@label='تسجيل الدخول'])[1]",
+          "IOSEnglish": "//*[@label='Login' or @label='Login, disabled']",
+          "AndroidArabic": "//*[@text='Login']",
+          "AndroidEnglish": "//*[@text='Login']"
+        }
+      ]
+    }
+  ]
+}
