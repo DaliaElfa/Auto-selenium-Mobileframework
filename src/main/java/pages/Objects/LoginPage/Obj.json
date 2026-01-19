@@ -9,7 +9,7 @@
           "AndroidEnglish": ""
         }
       ],
-      "UserField": [
+      "txt_userName": [
         {
           "IOSArabic": "PreLogin-Login-useTouchId-login",
           "IOSEnglish": "PreLogin-Login-useTouchId-login",
@@ -17,7 +17,7 @@
           "AndroidEnglish": "PreLogin-Login-useTouchId-login"
         }
       ],
-      "PasswordField": [
+      "txt_Password": [
         {
           "IOSArabic": "(.//*[@label='تسجيل الدخول'])[1]",
           "IOSEnglish": "//*[@label='Login' or @label='Login, disabled']",
