@@ -20,7 +20,7 @@ public class BaseTest {
     protected PageObjectManager pageManager;
 
     @Parameters({"platform", "runMode"})
-    @BeforeMethod
+    @BeforeMethod(alwaysRun = true)
     public void setUp(@Optional("android") String platform,
                       @Optional("local") String runMode) throws MalformedURLException {
         //ConfigReader.set("platform",platform);

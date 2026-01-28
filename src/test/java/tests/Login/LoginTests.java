@@ -14,7 +14,7 @@ public class LoginTests extends BaseTest {
 
     private LoginPage loginPage;
 
-    @Test
+    @Test(groups = {"login","smoke", "regression"})
     @Story("Valid login")
     @Description("Verify user can login with valid credentials")
     @Severity(SeverityLevel.CRITICAL)

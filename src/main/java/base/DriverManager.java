@@ -1,5 +1,5 @@
 package base;
-import drivers.BrowserStackDriverFactory;
+import drivers.CloudPlatformDriverFactory;
 import drivers.LocalDriverFactory;
 import io.appium.java_client.AppiumDriver;
 import utils.ConfigReader;
@@ -11,7 +11,7 @@ public class DriverManager {
     public static void initializeDriver() throws MalformedURLException {
         String runMode = ConfigReader.get("runMode");
         if (runMode.equalsIgnoreCase("browserstack")) {
-            driver.set(BrowserStackDriverFactory.createDriver());
+            driver.set(CloudPlatformDriverFactory.createDriver());
         } else {
             driver.set(LocalDriverFactory.createDriver());
         }
